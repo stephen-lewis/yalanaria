@@ -1,0 +1,24 @@
+Completion:
+    HeaderInsertion: Never
+    AllScopes: Yes
+    ArgumentLists: Delimiters
+    CodePatterns: None
+    MacroFilter: ExactPrefix
+
+Index:
+    Background: Build
+
+Diagnostics:
+    UnusedIncludes: Strict
+    MissingIncludes: None
+
+InlayHints:
+    Enabled: true
+    ParameterNames: true
+    DeducedTypes: true
+    Designators: true
+    BlockEnd: false
+    DefaultArguments: false
+
+Hover:
+    ShowAKA: true

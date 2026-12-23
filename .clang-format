@@ -1,0 +1,94 @@
+BasedOnStyle: LLVM
+
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+
+ColumnLimit: 120
+
+BreakBeforeBraces: Custom
+
+BraceWrapping:
+    AfterFunction: true
+    AfterControlStatement: Never
+    AfterEnum: false
+    AfterStruct: false
+    AfterUnion: false
+    BeforeElse: false
+    BeforeWhile: false
+    SplitEmptyFunction: false
+
+BreakAfterReturnType: AllDefinitions
+
+AllowShortBlocksOnASingleLine: Empty
+AllowShortFunctionsOnASingleLine: Empty
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+
+SpaceBeforeParens: ControlStatements
+
+PointerAlignment: Right
+DerivePointerAlignment: false
+
+SortIncludes:
+    Enabled: true
+    IgnoreCase: false
+    IgnoreExtension: false
+
+IncludeBlocks: Regroup
+IncludeIsMainRegex: '$'
+MainIncludeChar: Quote
+
+IncludeCategories:
+    # Aeternum headers
+    - Regex: '^"((base|renderer|game|platform|math|world)/|test\.h")'
+      Priority: 1
+      CaseSensitive: true
+
+    # Third-party headers
+    - Regex: '^<(GLFW|vulkan)/'
+      Priority: 2
+      CaseSensitive: true
+
+    # ISO C23 standard library headers
+    - Regex: '^<(assert|complex|ctype|errno|fenv|float|inttypes|iso646|limits|locale|math|setjmp|signal|stdalign|stdarg|stdatomic|stdbit|stdbool|stdckdint|stddef|stdint|stdio|stdlib|stdnoreturn|string|tgmath|threads|time|uchar|wchar|wctype)\.h>'
+      Priority: 4
+      CaseSensitive: true
+
+    # Everything else included with <> is platform/system
+    - Regex: '^<'
+      Priority: 3
+      CaseSensitive: true
+
+    # Other quoted headers, if any
+    - Regex: '^"'
+      Priority: 5
+      CaseSensitive: true
+
+AlignAfterOpenBracket: true
+AlignOperands: Align
+AlignTrailingComments: true
+
+AllowAllParametersOfDeclarationOnNextLine: false
+
+AlignConsecutiveAssignments:
+    Enabled: true
+    AcrossEmptyLines: false
+    AcrossComments: false
+    AlignCompound: true
+    PadOperators: true
+
+AlignConsecutiveDeclarations:
+    Enabled: true
+    AcrossEmptyLines: false
+    AcrossComments: false
+    AlignFunctionDeclarations: false
+    AlignFunctionPointers: true
+
+AlignConsecutiveMacros:
+    Enabled: true
+    AcrossEmptyLines: false
+    AcrossComments: false
+
+BinPackArguments: true
+BinPackParameters: false
