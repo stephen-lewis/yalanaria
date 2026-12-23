@@ -11,3 +11,10 @@ build/
 
 # Scratch directory
 scratch/
+
+# Build artifacts
+*.o
+*.efi
+*.lib
+*.4m.fd
+*.img

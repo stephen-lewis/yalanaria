@@ -1,0 +1,10 @@
+CC 		:= clang
+LD 		:= ld.lld
+AS		:= clang
+AR 		:= llvm-ar
+OBJCOPY	:= llvm-objcopy
+OBJDUMP := llvm-objdump
+
+CFLAGS		:= -std=c23 -ffreestanding -Wall -Wextra -Wpedantic -fno-stack-protector -O0
+LDFLAGS		:=
+ASFLAGS		:=
